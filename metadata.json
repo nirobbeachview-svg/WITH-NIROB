@@ -1,0 +1,6 @@
+{
+  "name": "Riyadh Tailor",
+  "description": "Custom men's tailoring measurement and order tracking system for Thobes, suits, shirts, pants, and Punjabis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
